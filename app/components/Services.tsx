@@ -111,11 +111,11 @@ export default function Services() {
           </p>
         </div>
 
-        <div className="svc-grid grid sm:grid-cols-2 gap-px bg-brand-border rounded-2xl overflow-hidden">
+        <div className="svc-grid grid sm:grid-cols-2 gap-5">
           {services.map((s, i) => (
             <div
               key={i}
-              className="svc-card group bg-brand-black hover:bg-brand-surface p-8 transition-colors duration-300 cursor-default flex flex-col gap-5"
+              className="svc-card group bg-white rounded-2xl border border-brand-border shadow-sm hover:shadow-md p-7 transition-all duration-200 cursor-default flex flex-col gap-5"
             >
               <div className="flex items-start justify-between">
                 <div className="w-11 h-11 rounded-xl bg-brand-yellow/10 border border-brand-yellow/20 flex items-center justify-center text-brand-yellow group-hover:bg-brand-yellow/15 transition-colors">
